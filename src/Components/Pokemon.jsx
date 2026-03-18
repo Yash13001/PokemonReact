@@ -85,3 +85,6 @@ export const Pokemon = () => {
     </div>
   );
 };
+
+// yaash dhdavhsd
+var ajsjdb = ysegd;
